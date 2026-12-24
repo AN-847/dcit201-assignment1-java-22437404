@@ -1,8 +1,8 @@
 // Name: Apoga Nelly | Student ID: 22437404 | Question 1
 public class WalletTest {
     public static void main(String[] args) {
-        MoMoWallet wallet1 = new MoMoWallet("Ama Mensah", "0241234567", "1234");
-        MoMoWallet wallet2 = new MoMoWallet("Kojo Asare", "0557654321", "4321");
+        MoMoWallet wallet1 = new MoMoWallet("Apoga Nelly", "0242744036", "1234");
+        MoMoWallet wallet2 = new MoMoWallet("Apoga Kelvin", "0533225086", "4321");
 
         System.out.println("Valid deposit: " + wallet1.deposit(6000));
         System.out.println("Invalid deposit: " + wallet1.deposit(0));
@@ -14,7 +14,7 @@ public class WalletTest {
         System.out.println("PIN change: " + wallet1.changePin("1234", "5678"));
 
         try {
-            MoMoWallet invalidWallet = new MoMoWallet("Invalid User", "12345", "1234");
+             new MoMoWallet("Invalid User", "12345", "1234");
         } catch (IllegalArgumentException e) {
             System.out.println("Invalid phone caught: " + e.getMessage());
         }

@@ -88,8 +88,8 @@ Withdrawal above balance: false
 Withdrawal above daily limit: false
 PIN change: true
 Invalid phone caught: Phone number must be 10 digits starting with 0.
-Ama Mensah (024****567): GHS 4500.00
-Kojo Asare (055****321): GHS 1000.00
+Apoga Nelly (024****036): GHS 4500.00
+Apoga Kelvin(053****086): GHS 1000.00
 ```
 
 ### Question 2 output
@@ -109,23 +109,23 @@ Fare for 20 km: GHS 120.00
 
 ### Question 3 output
 ```text
-ID: ST001 | Name: Ama Mensah | Role: Salaried | Pay: GHS 4000.00
-ID: ST002 | Name: Kojo Asare | Role: Hourly | Pay: GHS 4375.00
-ID: ST003 | Name: Abena Owusu | Role: Commission | Pay: GHS 2500.00
-ID: ST004 | Name: Yaw Boateng | Role: Intern | Pay: GHS 1200.00
+ID: ST001 | Name: Apoga Rauf | Role: Salaried | Pay: GHS 4000.00
+ID: ST002 | Name: Apoga Sadia | Role: Hourly | Pay: GHS 4375.00
+ID: ST003 | Name: Apoga Rayan | Role: Commission | Pay: GHS 2500.00
+ID: ST004 | Name: Apoga Majid | Role: Intern | Pay: GHS 1200.00
 Total payroll: GHS 12075.00
 10% bonus: GHS 400.00
 15% bonus: GHS 600.00
-Ama Mensah receives a monthly salary.
-Kojo Asare worked 170.0 hours.
-Abena Owusu made sales of GHS 10000.00.
-Yaw Boateng is on a fixed stipend.
+Apoga Rauf receives a monthly salary.
+Apoga Sadia worked 170.0 hours.
+Apoga Rayan made sales of GHS 10000.00.
+Apoga Majid is on a fixed stipend.
 ```
 
 ### Question 4 output
 ```text
-Channel: SMS | Recipient: 0241234567 | Message: This is a short SMS message fo... | Cost: GHS 0.05
-Channel: SMS | Recipient: 0551234567 | Message: This SMS message is deliberate... | Cost: GHS 0.10
+Channel: SMS | Recipient: 0533229067 | Message: This is a short SMS message fo... | Cost: GHS 0.05
+Channel: SMS | Recipient: 0536895811 | Message: This SMS message is deliberate... | Cost: GHS 0.10
 Channel: Email | Recipient: nelly@example.com | Message: Your lecture has been moved. | Cost: GHS 0.00
 Channel: Push | Recipient: tok_123456789 | Message: A new notice is available. | Cost: GHS 0.00
 Failed: invalid recipient for Email

@@ -3,9 +3,9 @@ public class NotificationTest {
     public static void main(String[] args) {
         NotificationService service = new NotificationService();
 
-        service.add(new SmsNotification("0241234567",
+        service.add(new SmsNotification("0533229067",
                 "This is a short SMS message for the students."));
-        service.add(new SmsNotification("0551234567",
+        service.add(new SmsNotification("0536895811",
                 "This SMS message is deliberately longer than one hundred and sixty characters. "
                 + "It is used to test that the cost is charged for every 160 characters or part of 160 characters."));
         service.add(new EmailNotification("nelly@example.com", "Your lecture has been moved."));

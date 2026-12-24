@@ -2,10 +2,10 @@
 public class PayrollTest {
     public static void main(String[] args) {
         Employee[] staff = {
-            new Employee("Ama Mensah", "ST001", 4000),
-            new HourlyEmployee("Kojo Asare", "ST002", 25, 170),
-            new CommissionEmployee("Abena Owusu", "ST003", 2000, 10000, 0.05),
-            new Intern("Yaw Boateng", "ST004")
+            new Employee("Apoga Rauf", "ST001", 4000),
+            new HourlyEmployee("Apoga Sadia", "ST002", 25, 170),
+            new CommissionEmployee("Apoga Rayan", "ST003", 2000, 10000, 0.05),
+            new Intern("Apoga Majid", "ST004")
         };
 
         for (Employee e : staff) {
