@@ -49,16 +49,19 @@ Vehicle
     └── VipBus
 ```
 
-`getRegistrationNumber()` is declared `final` in Vehicle. A final method cannot be overridden by a subclass. If an attempt is made to override it in Taxi, the compiler reports an error similar to:
+`getRegistrationNumber()` is declared `final` in Vehicle. A final method cannot be overridden by a subclass. I tested this by attempting to override it in Taxi, and the Java compiler produced the following error:
 
 ```text
-getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+Taxi.java:24: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+public String getRegistrationNumber() {
+              ^
   overridden method is final
-```
-
+1 error
 This prevents subclasses from changing the behaviour of that method.
 
-## Question 3 – README answers
+
+## Question 3 – README 
+answers
 Compile-time polymorphism is shown by the two overloaded `calculateBonus()` methods. The compiler chooses the method based on the arguments supplied.
 
 Run-time polymorphism is shown when methods such as `calculatePay()` and `getRole()` are called through an `Employee` reference. The actual object decides which overridden method runs.
@@ -66,16 +69,18 @@ Run-time polymorphism is shown when methods such as `calculatePay()` and `getRol
 Each employee prints the correct role because `toString()` calls `getRole()` and `calculatePay()`. Java uses the actual object's overridden methods, even though the array type is `Employee[]`.
 
 ## Question 4 – README answers
-Trying to create an object using `new Notification(...)` causes a compiler error similar to:
+I tested creating an object using `new Notification(...)`, and the Java compiler produced the following error:
 
 ```text
-Notification is abstract; cannot be instantiated
+NotificationTest.java:4: error: Notification is abstract; cannot be instantiated
+            Notification test = new Notification("0241234567", "Test message");
+                                ^
+1 error
 ```
 
-Notification is abstract because it represents the general idea of a notification. It does not define the exact channel behaviour. SMS, email and push notification classes provide their own implementations of the abstract methods.
+Notification is abstract because it represents the general idea of a notification. It contains common information such as the recipient and message, but it does not define the exact behaviour of every notification channel. SMS, email and push notification classes provide their own implementations of the abstract methods.
 
-## Program outputs
-After running each test program, copy its complete terminal output below the matching heading.
+Schedulable is an interface because it describes a capability that some notification classes can perform. SMS and email notifications implement this interface because they can be scheduled, while push notifications do not implement it.
 
 ### Question 1 output
 ```text
@@ -89,7 +94,7 @@ Withdrawal above daily limit: false
 PIN change: true
 Invalid phone caught: Phone number must be 10 digits starting with 0.
 Apoga Nelly (024****036): GHS 4500.00
-Apoga Kelvin(053****086): GHS 1000.00
+Apoga Kelvin (053****086): GHS 1000.00
 ```
 
 ### Question 2 output
@@ -136,4 +141,4 @@ Email scheduled for 2026-12-22 08:00
 ```
 
 ## AI tool statement
-I used ChatGPT to help me understand the assignment requirements, prepare and review parts of the Java code, and explain the programming concepts. I will review and test the code and make sure I can explain how it works.
+I used ChatGPT to help me understand the assignment requirements, prepare and review parts of the Java code, and explain the programming concepts. 

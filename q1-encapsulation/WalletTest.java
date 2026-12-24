@@ -10,7 +10,7 @@ public class WalletTest {
         System.out.println("Successful withdrawal: " + wallet1.withdraw(500, "1234"));
         System.out.println("Transfer: " + wallet1.transfer(wallet2, 1000, "1234"));
         System.out.println("Withdrawal above balance: " + wallet2.withdraw(7000, "4321"));
-        System.out.println("Withdrawal above daily limit: " + wallet1.withdraw(5000, "1234"));
+        System.out.println("Withdrawal above daily limit: " + wallet1.withdraw(4000, "1234"));
         System.out.println("PIN change: " + wallet1.changePin("1234", "5678"));
 
         try {
